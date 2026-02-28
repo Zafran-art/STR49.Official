@@ -1,0 +1,411 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #e5e5e5;
+    padding: 15px 40px;
+}
+
+.logo img {
+    height: 50px;
+}
+
+.menu {
+    display: flex;
+    gap: 30px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #980077;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.menu {
+    display: flex;
+    gap: 30px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #980077; 
+    font-weight: 600;
+    text-transform: uppercase;
+    position: relative; 
+    padding-bottom: 5px;
+}
+
+
+.menu a::after {
+    content: '';
+    position: absolute;
+    width: 0; 
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: #980077;
+    transition: width 0.3s ease; 
+}
+
+
+.menu a:hover::after {
+    width: 100%;
+}
+
+
+.menu a.active::after {
+    width: 100%;
+}
+
+
+.right-menu {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.right-menu a {
+    text-decoration: none;
+    color: rgb(131, 5, 142);
+    font-weight: 500;
+}
+
+.right-menu i {
+    font-size: 18px;
+    cursor: pointer;
+    color: black;
+}.hero {
+    /* url(images/super_resolution_20260225222511172.jpg) */
+   background-image: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)), url('images/super_resolution_20260225222511172.jpg');
+    height: 80vh; 
+    background-size: cover; 
+    background-position: center; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+/* Container Utama */
+.container {
+    padding: 50px 10%;
+    background-color: #ffffff; /* Warna hijau lembut macam dalam gambar */
+}
+
+/* Grid untuk 3 Kad Atas */
+.card-grid {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 50px;
+}
+
+.card {
+    flex: 1;
+    position: relative;
+    overflow: hidden;
+    border: 3px solid #360034; /* Frame hijau */
+}
+
+.card img {
+    width: 100%;
+    display: block;
+}
+
+.card-label {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    background: rgba(104, 0, 89, 0.8);
+    color: white;
+    padding: 5px 15px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* Bahagian Movie */
+.section-title {
+    color: #650187;
+    margin-bottom: 20px;
+}
+
+.movie-grid {
+    display: flex;
+    gap: 20px;
+}
+
+.movie-card {
+    flex: 1;
+}
+
+.video-placeholder {
+    position: relative;
+    border: 2px solid black;
+}
+
+.video-placeholder img {
+    width: 100%;
+}
+
+.play-icon {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 50px;
+    color: red;
+}
+
+.see-more-container {
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 80px;
+}
+
+.see-more {
+    background: black;
+    color: white;
+    padding: 10px 40px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+@media (max-width: 768px) {
+    
+    /* 1. Navbar: bagi dia boleh scroll atau susun tegak */
+    .menu {
+        display: none; /* Biasanya kita guna 'hamburger menu' untuk hp, tapi untuk test, kita sorok dulu */
+    }
+
+    /* 2. Hero Section: kecilkan sikit tinggi dia supaya tak melimpah */
+    .hero {
+        height: 40vh; 
+    }
+
+    /* 3. Grid Gambar: Tukar dari sebaris ke satu-satu (menegak) */
+    .card-grid, .movie-grid {
+        flex-direction: column; /* Gambar akan disusun ke bawah */
+        gap: 15px;
+    }
+
+    .container {
+        padding: 30px 5%; /* Kurangkan padding tepi supaya gambar lebih besar */
+    }
+
+    /* 4. Saiz Tulisan */
+    .section-title {
+        font-size: 1.2rem;
+    }
+}.news-list {
+    margin-bottom: 50px;
+    border-top: 1px solid #ddd;
+}
+
+.news-item {
+    display: block;
+    text-decoration: none;
+    padding: 20px 0;
+    border-bottom: 1px dotted #ccc;
+}
+
+.news-meta {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.news-label {
+    background-color: black;
+    color: white;
+    padding: 2px 10px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.news-date, .news-headline {
+    color: #680059; /* Warna Ungu mengikut Gambar 1 */
+    font-weight: 600;
+}
+
+.release-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.release-card {
+    text-align: left;
+}
+
+.release-card img {
+    width: 100%;
+    aspect-ratio: 1 / 1; 
+    object-fit: cover;
+    border: 1px solid #ddd;
+    margin-bottom: 10px;
+}
+
+.release-name {
+    color: #008000;
+    font-weight: bold;
+    font-size: 1rem;
+    margin-bottom: 5px;
+}
+
+.release-date {
+    color: #008000;
+    font-size: 0.8rem;
+    font-weight: 500;
+}
+
+@media (max-width: 768px) {
+    .release-grid {
+        grid-template-columns: repeat(2, 1fr); 
+    }
+}
+.release-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 20px;
+    margin-bottom: 20px; 
+}
+
+.release-card {
+    flex: 1;
+    text-align: left; /* Teks rapat ke kiri seperti rujukan */
+}
+
+.release-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin-bottom: 10px;
+    border: 1px solid #ddd; /* Tambah border nipis jika mahu */
+}
+
+.release-name {
+    color: #008000; /* Hijau seperti rujukan */
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 2px;
+}
+
+.release-date {
+    color: #008000;
+    font-size: 11px;
+}/* Style untuk Sponsor */
+.sponsor-section {
+    padding: 50px 10%;
+    background-color: #ffffff;
+    text-align: center;
+}
+
+.sponsor-title {
+    font-size: 2rem;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+.sponsor-grid {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.sponsor-grid img {
+    height: 60px; /* Laraskan mengikut saiz logo anda */
+    width: auto;
+    filter: grayscale(0%); /* Pastikan logo berwarna */
+}
+
+/* Style untuk Footer */
+.footer {
+    background-color: #e586ff; /* Warna hijau lembut mengikut imej */
+    padding: 40px 10%;
+    text-align: center;
+}
+
+.footer-links {
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #444;
+    font-size: 0.8rem;
+}
+
+.footer-socials {
+    font-size: 24px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.footer-socials i {
+    cursor: pointer;
+    color: #333;
+    border: 1px solid #333;
+    padding: 10px;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer-info {
+    font-size: 0.7rem;
+    color: #555;
+    line-height: 1.6;
+}
+.group-bar-section {
+    background-color: #50005d; 
+    padding: 30px 5%;
+    text-align: center;
+}
+
+.group-bar-title {
+    color: white;
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.group-logo-grid {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px; 
+}
+
+.group-logo-grid img {
+    height: 50px; 
+    width: auto;
+    display: block;
+}
+
+
+@media (max-width: 768px) {
+    .group-logo-grid img {
+        height: 40px; 
+    }
+}

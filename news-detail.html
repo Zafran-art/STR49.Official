@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>News Detail - My Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        .news-detail-container {
+            display: flex;
+            padding: 50px 10%;
+            gap: 50px;
+        }
+        .sidebar {
+            width: 250px;
+            border-top: 2px solid #680059;
+        }
+        .sidebar h3 { color: #680059; margin: 10px 0; }
+        .sidebar-item {
+            display: block;
+            padding: 10px 0;
+            border-bottom: 1px dotted #ccc;
+            color: #680059;
+            text-decoration: none;
+            font-size: 0.9rem;
+        }
+        .main-content {
+            flex: 1;
+        }
+        .main-content h1 { color: #680059; margin-bottom: 5px; }
+        .content-body {
+            margin-top: 30px;
+            line-height: 1.8;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <section class="news-detail-container">
+        <aside class="sidebar">
+            <h3>NEWS LIST</h3>
+            <a href="#" class="sidebar-item">Notice : First Single Release "Heavy Rotation STR49" coming soon</a>
+            <a href="#" class="sidebar-item">OFFICIAL ANNOUNCEMENT...</a>
+        </aside>
+
+        <main class="main-content">
+            <h1>Notice : First Single Release "Heavy Rotation STR49" coming soon</h1>
+            <p style="color: #680059; font-weight: bold;">2026.02.07</p>
+            <hr>
+            <div class="content-body">
+                <p>We gladly announce the upcoming release of our first single "Heavy Rotation STR49".</p>
+                <p>Stay tuned for more updates!</p>
+                <p>Hope you will enjoy it!</p>
+                <br>
+                <p>Management Team</p>
+            </div>
+        </main>
+    </section>
+</body>
+</html>
